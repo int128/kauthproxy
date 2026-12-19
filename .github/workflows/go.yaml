@@ -50,4 +50,4 @@ jobs:
           cache-dependency-path: go.sum
       - run: go mod tidy
       - run: make generate
-      - uses: int128/update-generated-files-action@162cf533b172ed3cb914794927bd8359236bcd64 # v2.120.0
+      - uses: int128/update-generated-files-action@dce1c7d4f8cee0e9596df03abc9578d21724c071 # v2.121.0
